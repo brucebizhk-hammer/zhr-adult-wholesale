@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /zhr-adult-wholesale/
+Sitemap: https://brucebizhk-hammer.github.io/zhr-adult-wholesale/sitemap.xml
